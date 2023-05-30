@@ -68,7 +68,7 @@ Correct any issues if LUNs are missing.
 # oracleasm listdisks
 •	Notify the Operations DBAs that no additional LUNs should be presented to the hosts without including the new hosts.
 
-10.	Install and configure Patrol at http://taspmods151.cernerasp.com/patrol/.  Do not select the ORACLE KM from the Knowledge Modules list due to the pending OEM migration.
+10.	Install and configure Patrol .  Do not select the ORACLE KM from the Knowledge Modules list due to the pending OEM migration.
 
 11.	Run the following commands to modify the directories created in build wiki the for the Oracle installation.
 [root on <new additional host #1>]
@@ -178,7 +178,7 @@ p3516.world =
  )
 
 •	Run tns_check against the file to validate.
-wget -O /tmp/tns_check.ksh https://raw.github.cerner.com/CWXTI/ggmig/master/tns_check.ksh
+wget -O /tmp/tns_check.ksh https://raw.github.com/ORACLE/ggmig/master/tns_check.ksh
 dos2unix /tmp/tns_check.ksh
 chmod 755 /tmp/tns_check.ksh
 chown oracle:oinstall /tmp/tns_check.ksh
