@@ -30,8 +30,7 @@ NOTE: Repeat all the following steps on ALL NEW hosts, if more than one are bein
 
 Prep Steps:
 1.	Receive new hosts from Infrastructure team and use the wiki document to perform most of the remaining build steps.   
-2.	Log a Ark provisioning request by selecting  “Add Database Nodes To Existing Cluster Preparation”  using this link
-  https://automation.cernerasp.com/ark/  Only select the new host
+2.	Log a Ark provisioning request by selecting  “Add Database Nodes To Existing Cluster Preparation” 
 3.	Run ib_setup.sh from wiki  to create bond1 and setup Infiniband. (Will need to get the previous pkey used)
 4.	Create a “Co-pilot” sub-task in the JIRA and assign a DBA to review the build work.
 
@@ -46,13 +45,12 @@ e.g
 	# cat /tmp/check_net.txt
 bond0 bond0  170.71.237.229 10000Mb/s:Full:yes        D: 'KC1P35-RED(FOC2047R1HW)'    
 
-7.	Determine if 724 Golden Gate is present and log JIRA to "CWxTI Availability" and state in the Jira the date and time.  They will need to add new thread(s) to the configuration.
+7.	Determine if Golden Gate is present" .  They will need to add new thread(s) to the configuration.
 
-8.	Request a new Kart audit for new hosts, and request to have them added to the current domain.  
-•	Open http://knowledge.northamerica.cerner.net 
-•	Select “Contact Us”
-•	Select “Other”
-•	Type in details asking for manual audits of new hostname(s).  This will create a JIRA.
+
+•	Repeat the same steps, but this time state that the node(s) should be added to the domain (the total DB node list for your target domain), this is for continuous auditing of the new node(s). This will create another JIRA.
+
+
 •	Repeat the same steps, but this time state that the node(s) should be added to the domain (the total DB node list for your target domain), this is for continuous auditing of the new node(s). This will create another JIRA.
 
 9.	Log CR for cross-presentation of all shared LUNs.
