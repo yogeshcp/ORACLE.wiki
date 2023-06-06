@@ -6,9 +6,9 @@ This WI is to set up an admin database for failover.
     In the active-active configuration where there are more than two nodes in the cluster, the last two nodes will be used to set up admin database for failover.
 
 1. Determine if failover is configured for the admin database
-export GRID_HOME= <GRID HOME PATH>
-export DB_HOME=<DB HOME PATH>
-export ORACLE_HOME=$DB_HOME  
+`export GRID_HOME= <GRID HOME PATH>`
+`export DB_HOME=<DB HOME PATH>`
+`export ORACLE_HOME=$DB_HOME  `
   
 $GRID_HOME/bin/crsctl status resource ora.admin.db -p | grep -E ‘HOSTING_MEMBERS|INSTANCE_FAILOVER’
 
