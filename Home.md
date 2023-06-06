@@ -14,6 +14,4 @@
 
 [Sanity check for Active Active Database](https://github.com/yogeshcp/ORACLE/wiki/Sanity-check-for-Active-Active-Active-Database-maintenance-activity.)
 
-***
-
 [Setup Admin database for failover](https://github.com/yogeshcp/ORACLE/wiki/Setup-Admin-database-for-failover)
